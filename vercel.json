@@ -2,6 +2,14 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "yehiaflowers.vercel.app" }],
+      "destination": "https://yehiaflowers.com/$1",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     { "source": "/o/:token", "destination": "/order/index.html" },
     { "source": "/admin", "destination": "/admin/index.html" }
